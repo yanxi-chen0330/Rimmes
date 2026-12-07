@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "description": "Outcome of stage 2 (rimmes stage2 aggregate --final) on the 22 development subjects. Stage 3 trains and tests the schemes of this choice; it checks this record and, if present, results/stage2/development_report.json.",
+  "combination_methods": [
+    "hmm",
+    "multiscale"
+  ],
+  "final_selection": {
+    "scheme": "combination",
+    "eligible": [
+      "xgboost",
+      "multiscale",
+      "hmm",
+      "hmm_no_prior",
+      "majority_voting",
+      "learned_correction",
+      "gait_periodicity",
+      "inclination",
+      "class_weighting",
+      "hierarchical",
+      "combination"
+    ],
+    "tied": [
+      "hmm",
+      "combination"
+    ]
+  }
+}

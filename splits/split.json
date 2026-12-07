@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "seed": 20260001,
+  "development": [
+    "S006",
+    "S009",
+    "S010",
+    "S012",
+    "S013",
+    "S018",
+    "S019",
+    "S021",
+    "S022",
+    "S023",
+    "S024",
+    "S025",
+    "S028",
+    "S029",
+    "S030",
+    "S031",
+    "S032",
+    "S033",
+    "S034",
+    "S035",
+    "S037",
+    "S038"
+  ],
+  "test": [
+    "S008",
+    "S014",
+    "S015",
+    "S016",
+    "S017",
+    "S020",
+    "S026",
+    "S027",
+    "S036"
+  ],
+  "coverage": {
+    "development": {
+      "walking": {
+        "windows": 15488,
+        "people": 22
+      },
+      "running": {
+        "windows": 1856,
+        "people": 13
+      },
+      "standing": {
+        "windows": 11334,
+        "people": 22
+      },
+      "sitting": {
+        "windows": 17860,
+        "people": 21
+      },
+      "lying": {
+        "windows": 3502,
+        "people": 18
+      },
+      "cycling": {
+        "windows": 4263,
+        "people": 12
+      }
+    },
+    "test": {
+      "walking": {
+        "windows": 3412,
+        "people": 9
+      },
+      "running": {
+        "windows": 1599,
+        "people": 7
+      },
+      "standing": {
+        "windows": 4256,
+        "people": 9
+      },
+      "sitting": {
+        "windows": 14927,
+        "people": 9
+      },
+      "lying": {
+        "windows": 2332,
+        "people": 7
+      },
+      "cycling": {
+        "windows": 1898,
+        "people": 7
+      }
+    }
+  }
+}

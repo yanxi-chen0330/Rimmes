@@ -1,0 +1,15 @@
+# Optional: locations other than the defaults. Copy this file (for example to
+# configs/paths.yaml, which is ignored by git), keep the entries you need and pass it with
+# --paths. Relative entries are resolved against the directory of the file.
+
+# HARTH v2.0: the 31 CSV files S006.csv ... S038.csv (default: data/harth).
+harth_dir: ../data/harth
+
+# HAR70+: the 18 CSV files 501.csv ... 518.csv (default: data/har70plus).
+har70plus_dir: ../data/har70plus
+
+# All results are written below this directory (default: results).
+output_dir: ../results
+
+# Subject draws, folds and data manifests (default: splits).
+# splits_dir: ../splits

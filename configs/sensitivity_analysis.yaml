@@ -1,0 +1,15 @@
+# Sensitivity analysis: the seven classifiers on the 22 development subjects.
+# Use with: rimmes compare-classifiers --config configs/sensitivity_analysis.yaml ...
+name: sensitivity_analysis
+title: Sensitivity analysis
+subjects: development              # eight | development
+inner: registered_folds            # hyperparameters chosen with the five folds of splits/folds.json
+inference_batch: 256               # zero-padded blocks of 256 windows of one state chain
+audit: true                        # truncated-replay audit of every held-out subject
+xgboost_probability: native        # XGBoost probabilities as returned (float32)
+threads: 4                         # also the PyTorch threads of the deep classifiers
+report:
+  subject_mean: weighted           # summed like the bootstrap draws (weights 1)
+  comparisons: true                # each classifier minus XGBoost, with the bootstrap interval
+  tie_margin: 0.01                 # classifiers within 1 percentage point of the first are tied
+  xgboost_details: false

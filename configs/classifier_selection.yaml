@@ -1,0 +1,15 @@
+# Base classifier selection: seven classifiers on the eight subjects of splits/eight_subjects.json.
+# Use with: rimmes compare-classifiers --config configs/classifier_selection.yaml ...
+name: classifier_selection
+title: Base classifier selection
+subjects: eight                    # eight | development
+inner: leave_one_subject_out       # hyperparameters chosen inside the 7 training subjects
+inference_batch: null              # predict all windows of a subject at once
+audit: false
+xgboost_probability: normalized    # XGBoost rows rescaled to sum to 1 in float64, like the other classifiers
+threads: 8                         # also the PyTorch threads of the deep classifiers
+report:
+  subject_mean: plain              # numpy.mean of the defined per-subject values
+  comparisons: false               # no differences from XGBoost (Table 3)
+  tie_margin: null
+  xgboost_details: true            # pooled confusion matrix and spurious transitions per hour
